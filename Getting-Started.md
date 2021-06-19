@@ -73,11 +73,10 @@ jsPsych.init({
 
 ```
 
-But if you paste this code into the code-editor window, it will simply print **Bonjour-Hi!** in the task window, and thus in your browser! Cool, right?
-
 This is basically the simplest possible experiment. It displays one thing and waits for the participant to respond.
+if you paste this code into the code-editor window, it won't work, but if you use the code below, it will simply print **Bonjour-Hi!** in the task window, and thus in your browser! Cool, right?
 
-Here's the code:
+Here's the code you'll need:
 
 ```js
 
@@ -96,14 +95,14 @@ jsPsych.init({
 
 ```
 
-And here's the output in the Task Preview window. 
+And here's the output in the **Task Preview** window. 
 
 ![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/bonjour.png)
 
-Click on the task preview, and press any key to finish the trial. The system will log the stimulus, your reaction time and your response (the key you pressed) automatically. 
+Click on the **Task Preview**, and press any key to finish the trial. The system will log the stimulus, your reaction time and your response (the key you pressed) automatically. 
 
 ![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/rt.png)
 
-Try playing with this trial, see what you can do! Here is the [page](https://www.jspsych.org/plugins/jspsych-html-keyboard-response/) for ****html-keyboard-response****. See if you can figure out how to change how long **Bonjour-Hi!** stays on screen. 
+Try playing with this trial, see what you can do! Here is the [page](https://www.jspsych.org/plugins/jspsych-html-keyboard-response/) for ****html-keyboard-response****. See if you can figure out how to change how long **Bonjour-Hi!** stays on screen. *Hint*: the answer can be found in the last example of that jsPsych page. 
 
 
