@@ -16,31 +16,31 @@ The easiest way is to just jump right in and make a really simple experiment.
 
 Go to the [Cognition.run](https://www.cognition.run/register) page and sign up for an account. 
 
-![The login page for cognition.run](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/login.png)
+![The login page for cognition.run](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/00_interest/tutorial/login.png)
 
 You'll reach a homepage where your tasks will be. You probably won't have any tasks yet, so go ahead and hit the **+ New task** button. 
 
-![The homepage for cognition.run](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/tasks.png)
+![The homepage for cognition.run](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/00_interest/tutorial/tasks.png)
 
 You'll need to give your task a name. 
 
-![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/config.png)
+![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/00_interest/tutorial/config.png)
 
 Click the Advanced configuration button and deselect the IP address box. This will protect the privacy of your participants. Also as a side-note, you should never ask your participants to provide personal information unless you are able to protect their info or anonymize their data. 
 
-![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/ip.png)
+![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/00_interest/tutorial/ip.png)
 
 The system automatically makes a link for you to share with your participants. You'll see that no data has been collected because no one has done your experiment yet! 
 
-![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/link.png)
+![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/00_interest/tutorial/link.png)
 
 Now you'll need to actually make the experiment, so click on **Configuration** and double-check that your task is named properly. Make sure to check the **Accepting participants** button. You can un-click this if ever your experiment has a bug and you don't want people to run if before you fix it. Click save, then click **Source code** on the next page. 
 
-![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/save.png)
+![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/00_interest/tutorial/save.png)
 
 You'll see three elements here on this page. They seem scary but I promise they aren't. On the left is the version of JsPsych, which you can change if you want to use an older version, but the system will select the newest version for you automatically. In the middle is the code editor. You only put JavaScript code in here, no need for HTML or CSS. On the far right is a preview of your task, which will refresh any time you add new code. It will also update any recorded data as you do the task, so you can make sure the right stuff is saving. 
 
-![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/editor.png)
+![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/00_interest/tutorial/editor.png)
 
 If you're familiar with JavaScript code, you'll know that you usually need CSS and HTML (all the stuff in green and blue) to make it run. Not the case here. Normal code for this bonjour-hi task would look like this:
 
@@ -97,11 +97,11 @@ jsPsych.init({
 
 And here's the output in the **Task Preview** window. 
 
-![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/bonjour.png)
+![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/00_interest/tutorial/bonjour.png)
 
 Click on the **Task Preview**, and press any key to finish the trial. The system will log the stimulus, your reaction time and your response (the key you pressed) automatically. 
 
-![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/interest/tutorial/rt.png)
+![](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/00_interest/tutorial/rt.png)
 
 Try playing with this trial, see what you can do! Here is the [page](https://www.jspsych.org/plugins/jspsych-html-keyboard-response/) for ****html-keyboard-response****. See if you can figure out how to change how long **Bonjour-Hi!** stays on screen. *Hint*: the answer can be found in the last example of that jsPsych page. 
 
