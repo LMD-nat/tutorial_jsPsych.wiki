@@ -14,6 +14,7 @@ We built a very simple questionnaire that stores data in JSON format. Code for t
 
 We also looked at the Need For Cognition Questionnaire (Cacioppo, Petty, & Kao, 1984). We stored the labels on this likert scale into its own variable to save time and space, and we also used a parsing function, which converts the data from JSON into a CSV format. This makes our data easier to look at and work with later. Code for that [here](https://github.com/LMD-nat/tutorial_jsPsych/blob/master/01_questionnaire/nfc.js). 
 
+The latest version of JsPsych doesn't seem to like this function very much, so you'll have to change the library version in the top left corner from 6.3.1 to 6.1.0 for this to work.
 ***
 
 ## Language
